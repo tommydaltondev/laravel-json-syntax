@@ -1,0 +1,61 @@
+@layer components {
+  .json-viewer {
+    @apply rounded-xl p-4 text-sm leading-6 font-mono border;
+  }
+
+  .json-viewer--dark {
+    @apply bg-slate-950 text-slate-100 border-slate-800;
+  }
+
+  .json-viewer--light {
+    @apply bg-slate-50 text-slate-900 border-slate-200;
+  }
+
+  .json-viewer .json-punctuation {
+    @apply text-slate-400;
+  }
+
+  .json-viewer--light .json-punctuation {
+    @apply text-slate-500;
+  }
+
+  .json-viewer .json-key {
+    @apply text-sky-300;
+  }
+
+  .json-viewer--light .json-key {
+    @apply text-sky-700;
+  }
+
+  .json-viewer .json-string {
+    @apply text-emerald-300;
+  }
+
+  .json-viewer--light .json-string {
+    @apply text-emerald-700;
+  }
+
+  .json-viewer .json-number {
+    @apply text-rose-300;
+  }
+
+  .json-viewer--light .json-number {
+    @apply text-rose-700;
+  }
+
+  .json-viewer .json-boolean {
+    @apply text-violet-300;
+  }
+
+  .json-viewer--light .json-boolean {
+    @apply text-violet-700;
+  }
+
+  .json-viewer .json-null {
+    @apply text-pink-300;
+  }
+
+  .json-viewer--light .json-null {
+    @apply text-pink-700;
+  }
+}
