@@ -1,6 +1,6 @@
 <?php
 
-use App\Support\JsonHighlighter;
+use App\src\JsonHighlighter;
 
 if (! function_exists('highlight_json')) {
     function highlight_json(mixed $value): string
